@@ -1,10 +1,10 @@
 # The Calling of the Dark King mod
 
-- Estado: Alpha 0.6.5 / En desarrollo.
-- State: Alpha 0.6.5 / In development
+- Estado: Alpha 0.7.0 / En desarrollo.
+- State: Alpha 0.7.0 / In development
 
-Mod de Hollow Knight que actualmente añade 4 amuletos, 7 enemigos y 2 salas de pruebas, más un pequeño lobby.
-	A Hollow Knight mod that currently adds 4 charms, 7 enemies, and 2 challenge rooms, plus a small lobby.
+Mod de Hollow Knight que actualmente añade 4 amuletos, 8 enemigos y 3 salas de pruebas, más un pequeño lobby.
+	A Hollow Knight mod that currently adds 4 charms, 8 enemies, and 3 challenge rooms, plus a small lobby.
 
 La información detallada de todas las características del mod se encuentra en /TheCallingOfTheDarkKingMod/Mod_Info/.
 	Detailed information on all the mod's features can be found in /TheCallingOfTheDarkKingMod/Mod_Info/.
@@ -58,6 +58,9 @@ Añade 7 enemigos nuevos:
 - Cáscara minera oxidada. Enemigo lento pero resistente.
 	- Golpea con fuerza si se encuentra cerca, expulsar proyectiles pegajosos si se encuentra lejos y cubrirse de ataques que vengan por arriba.
  	- Se necesita quitarle la armadura antes de dañarla permanentemente, si no se consigue matarla, recuperará su armadura.
+- Matriarca Zancacáscaras. Enemiga enorme, lenta y muy poderosa.
+	- Ejecuta golpes de bastante alcance muy poderosos o golpes rápidos de corto alcance.
+ 	- Cuenta con varias animaciones de muerte dependiendo de donde se le da el golpe mortal.	
 
 EN:
 
@@ -81,6 +84,9 @@ Adds 7 new enemies:
 - Rusty Minemould. A slow but resilient enemy.
 	- It strikes hard if it is close. It can launch sticky projectiles if it's far away and take cover from attacks coming from above.
 	- Its armor must be removed before it can be permanently damaged; if it isn't killed, it will regenerate its armor.
+- Female Phasmathode. A huge, slow, and very powerful enemy.
+	- She executes powerful long-range attacks or quick, short-range strikes.
+	- She has several death animations depending on where the fatal blow lands.
 
 ## Comandos de desarrollador / Developer comands
 
