@@ -3,11 +3,17 @@
 - Estado: Alpha 0.7.0 / En desarrollo.
 - State: Alpha 0.7.0 / In development
 
-Mod de Hollow Knight que actualmente añade 4 amuletos, 8 enemigos y 3 salas de pruebas, más un pequeño lobby.
-	A Hollow Knight mod that currently adds 4 charms, 8 enemies, and 3 challenge rooms, plus a small lobby.
+## Descripción / Description
 
-La información detallada de todas las características del mod se encuentra en /TheCallingOfTheDarkKingMod/Mod_Info/.
-	Detailed information on all the mod's features can be found in /TheCallingOfTheDarkKingMod/Mod_Info/.
+ES: 
+
+- Mod de Hollow Knight que actualmente añade 4 amuletos, 8 enemigos y 3 salas de pruebas, más un pequeño lobby.
+- La información detallada de todas las características del mod se encuentra en /TheCallingOfTheDarkKingMod/Mod_Info/.
+
+EN: 
+
+- A Hollow Knight mod that currently adds 4 charms, 8 enemies, and 3 challenge rooms, plus a small lobby.
+- Detailed information on all the mod's features can be found in /TheCallingOfTheDarkKingMod/Mod_Info/.
 
 ## Requisitos / Requirements
 
